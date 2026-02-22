@@ -1,0 +1,25 @@
+{
+  "name": "threads-cli",
+  "version": "0.1.0",
+  "description": "A CLI tool for the Meta Threads API",
+  "type": "module",
+  "bin": {
+    "threads": "./bin/threads.js"
+  },
+  "scripts": {
+    "start": "node bin/threads.js",
+    "dev": "node --watch bin/threads.js"
+  },
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "commander": "^12.0.0",
+    "node-fetch": "^3.3.2",
+    "ora": "^8.0.1",
+    "open": "^10.1.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["threads", "meta", "cli", "social-media"],
+  "license": "MIT"
+}
